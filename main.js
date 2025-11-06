@@ -37,7 +37,7 @@ function init() {
     console.log('Start Game!');
     renderHP.call(character);
     renderEnergy.call(character);
-    renderHP.call(character);
+    renderHP.call(enemy);
     $btnU.disabled = true;
 }
 
@@ -92,5 +92,6 @@ function changeEnergy(count) {
 function random(num) {
     return Math.ceil(Math.random() * num);
 }
+
 
 init();
